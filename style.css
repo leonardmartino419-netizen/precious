@@ -1,0 +1,95 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #000;
+  font-family: "Courier New", ui-monospace, monospace;
+}
+
+#game {
+  display: block;
+}
+
+#hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  color: #f5f5f5;
+}
+
+.panel {
+  background: rgba(10, 12, 16, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+#hud-top-left {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  line-height: 1.7;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+
+#hud-top-left span {
+  color: #ffd54a;
+  font-weight: bold;
+}
+
+#hud-speed {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  font-size: 34px;
+  font-weight: bold;
+  color: #ffd54a;
+}
+
+#hud-speed small {
+  font-size: 14px;
+  color: #f5f5f5;
+}
+
+#message {
+  position: absolute;
+  top: 18%;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 72px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.8);
+}
+
+#help {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  white-space: nowrap;
+  color: #cfd4dc;
+}
+
+#results {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 20px;
+  line-height: 1.8;
+  text-align: center;
+  padding: 24px 40px;
+}
+
+#results h2 {
+  margin: 0 0 12px;
+  color: #ffd54a;
+}
+
+.hidden {
+  display: none;
+}

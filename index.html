@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drift GP — Top-Down Arcade Racer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="hud">
+    <div class="panel" id="hud-top-left">
+      <div>LAP&nbsp; <span id="hud-lap">1/3</span></div>
+      <div>POS&nbsp; <span id="hud-pos">3/3</span></div>
+      <div>TIME&nbsp; <span id="hud-time">0:00.00</span></div>
+      <div>BEST&nbsp; <span id="hud-best">--:--.--</span></div>
+    </div>
+    <div class="panel" id="hud-speed"><span id="hud-speed-value">0</span> <small>km/h</small></div>
+    <div id="message"></div>
+    <div class="panel" id="help">
+      WASD / Arrows drive &nbsp;·&nbsp; Space handbrake &nbsp;·&nbsp; R respawn &nbsp;·&nbsp;
+      P pause &nbsp;·&nbsp; M mute &nbsp;·&nbsp; Enter restart
+    </div>
+    <div id="results" class="panel hidden"></div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
