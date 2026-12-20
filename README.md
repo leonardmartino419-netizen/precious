@@ -48,3 +48,18 @@ full `Game` class (countdown, driving, pause, respawn, mute, HUD):
 ```sh
 node tests/smoke.test.js
 ```
+
+## 3D version
+
+A Three.js-powered 3D racer lives in [`3d/`](3d/): chase camera, 3D car models
+with steering/spinning wheels and body roll, red/white curbs, trees, and
+instanced skid marks — with identical handling and lap rules. Open
+`3d/index.html` in a WebGL-capable browser. Three.js r152 is vendored in
+`3d/vendor/`, so it also works offline.
+
+The 3D logic is DOM-free like the 2D version and has its own test suites:
+
+```sh
+node 3d/tests/logic.test.js
+node 3d/tests/smoke.test.js
+```
