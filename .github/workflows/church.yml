@@ -1,0 +1,18 @@
+name: church-tests
+
+on:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: mbstring
+      - name: Church unit tests
+        run: php church/tests/run.php
+      - name: PHP syntax checks
+        run: find church/public_html church/tests -name '*.php' -print0 | xargs -0 -n1 php -l

@@ -62,4 +62,8 @@ The 3D logic is DOM-free like the 2D version and has its own test suites:
 ```sh
 node 3d/tests/logic.test.js
 node 3d/tests/smoke.test.js
+
+## Church website
+
+The International Spiritual Healing Church website and admin CMS live in [`church/`](church/). See [the church deployment guide](church/README.md) for cPanel setup and role permissions. The game above is unchanged.
 ```

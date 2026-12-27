@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">Church logo placeholder</title>
+  <rect width="96" height="96" rx="20" fill="#0b1f3a"/>
+  <path d="M48 18v48M34 34h28" stroke="#c9a227" stroke-width="8" stroke-linecap="round"/>
+  <path d="M24 78h48" stroke="#f7f3e8" stroke-width="6" stroke-linecap="round"/>
+</svg>
